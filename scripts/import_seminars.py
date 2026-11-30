@@ -14,6 +14,7 @@ GENERATED_MARKER = "generated_by: scripts/import_seminars.py"
 DEFAULT_GOOGLE_SHEET_URL = "https://docs.google.com/spreadsheets/d/1ZFOU0qNz010exBnI2UC_IALXu3Kdp9gDFC_SuSLUScs/export?format=csv&gid=0"
 DEFAULT_SHAREPOINT_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTQuijtqP317H2sYk84mriq9OTQhW624Jwn0RH5nv1OHdKsKTYggxKFnax9GAjG2dkT8OxH7825VrSW/pub?output=csv"
 DEFAULT_SOURCE_URLS = [DEFAULT_GOOGLE_SHEET_URL, DEFAULT_SHAREPOINT_URL]
+EXCLUDED_SEMINAR_SLUGS = {"camryn-mullin-2026-12-03"}
 DEFAULT_LOCATION = "Bell Room (Room 103) in the Rutherford building (3600 University) of McGill University"
 DEFAULT_START_HOUR = 15
 DEFAULT_START_MINUTE = 30
@@ -336,7 +337,7 @@ def main():
     for url in sources:
         for row in fetch_rows(url):
             record = parse_row(row)
-            if not record:
+            if not record or record["slug"] in EXCLUDED_SEMINAR_SLUGS:
                 continue
 
             key = (record["speaker"], record["date"].date().isoformat(), record["title"])
