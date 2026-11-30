@@ -1,5 +1,4 @@
 {{ $is_fr := eq site.Language.Lang "fr" }}
-{{ $button_url := cond $is_fr "activites/" "calendrier/" }}
 {{/* Use time.Time.In for compatibility with the deployed Hugo 0.135. */}}
 {{ $timezone := (time.AsTime "2000-01-01" "America/Toronto").Location }}
 <div class="col-12 weekly-activities" data-locale="{{ if $is_fr }}fr-CA{{ else }}en-CA{{ end }}">
@@ -20,7 +19,7 @@
   </div>
   <p class="weekly-activities-empty text-center" hidden>{{ if $is_fr }}Aucune activité n’est prévue cette semaine. Consultez le calendrier pour découvrir les prochains rendez-vous.{{ else }}No activities are scheduled this week. Check the calendar for upcoming events.{{ end }}</p>
   <noscript><p class="text-center">{{ if $is_fr }}Consultez le calendrier pour découvrir les activités de la semaine.{{ else }}Check the calendar to discover this week’s activities.{{ end }}</p></noscript>
-  <p class="text-center mt-3 mb-0"><a class="btn btn-primary" href="{{ $button_url | relLangURL }}">{{ if $is_fr }}Voir toutes les activités{{ else }}View the full calendar{{ end }} <span aria-hidden="true">→</span></a></p>
+  <p class="text-center mt-3 mb-0"><a class="btn btn-primary" href="{{ "activites/" | relLangURL }}">{{ if $is_fr }}Voir toutes les activités{{ else }}View all activities{{ end }} <span aria-hidden="true">→</span></a></p>
 </div>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
