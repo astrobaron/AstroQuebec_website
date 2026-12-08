@@ -2,10 +2,8 @@
 title: AstroQuébec Website Launch
 date: 2026-09-01
 draft: false
+summary: The Centre unveils its new website and logo under the AstroQuébec name.
 ---
-
-
-![AstroQuébec Logo](astroquebec_blue.png)
 
 We are pleased to announce that the Centre for Research in Astrophysique of Québec has been awarded funding under the FRQ’s 2026–2027 Strategic Clusters competition – NT sector.
 

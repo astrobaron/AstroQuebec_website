@@ -262,7 +262,6 @@ html:lang(en) .navbar-brand::after {
   background: var(--astroq-blue-dark);
 }
 
-.news-carousel-slide[hidden],
 .news-carousel-controls[hidden] {
   display: none;
 }
@@ -276,16 +275,38 @@ html:lang(en) .navbar-brand::after {
   margin: 0 auto;
 }
 
+.news-carousel[data-ready] .news-carousel-slides {
+  display: grid;
+}
+
+// Keep every slide in the same grid cell so the tallest card sets the height.
+.news-carousel[data-ready] .news-carousel-slide {
+  display: grid;
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.news-carousel[data-ready] .news-carousel-slide[hidden] {
+  // Override Bootstrap's hidden rule so inactive cards still size the grid.
+  display: grid !important;
+  visibility: hidden;
+}
+
 .news-carousel .card-simple {
   margin-top: 0;
   padding: 14px;
 }
 
+.news-carousel .card-simple:hover {
+  transform: none;
+}
+
 .news-carousel .article-banner {
+  display: block;
   width: 100%;
-  height: clamp(120px, 27vh, 230px);
-  object-fit: contain;
-  background: var(--astroq-soft);
+  height: auto;
+  aspect-ratio: 808 / 455;
+  object-fit: cover;
 }
 
 .news-carousel .article-title {

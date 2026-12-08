@@ -2,9 +2,8 @@
 title: Lancement du site AstroQuébec
 date: 2026-09-01
 draft: false
+summary: Le Centre de recherche en astrophysique du Québec devient AstroQuébec. Retrouvez nos nouvelles, nos activités et le répertoire de nos membres sur notre nouveau site.
 ---
-
-![Logo d’AstroQuébec](astroquebec_blue.png)
 
 C'est avec plaisir que nous anoncons que le Centre de recherche en astrophysique du Québec a été financé lors du concours Regroupements stratégiques 2026-2027 FRQ - secteur NT.
 
