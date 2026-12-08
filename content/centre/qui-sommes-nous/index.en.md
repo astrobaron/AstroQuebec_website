@@ -31,8 +31,10 @@ The CÉP is made up of students (MSc and PhD) and postdoctoral fellows from our 
 
 For 2026–2027, the members of the CÉP are:
 
-- Avidaan Srivastava, President, Université de Montréal
+- Avidaan Srivastava, Président, Université de Montréal
 - Laurie Amen, McGill University
 - Mélissa St-Pierre, Université Laval
+- Anabel Tan, UNiversité de Montréal
+- Florent Thibault, Bishop's University
 - Sam Wong, McGill University
 - Luna Zagorac, McGill University

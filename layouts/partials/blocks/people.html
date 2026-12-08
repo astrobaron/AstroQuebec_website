@@ -32,7 +32,7 @@
     {{ if $query | and (gt (len $block.content.user_groups) 1) }}
       <div class="col-md-12">
         {{ $group_title := . }}
-        {{ if eq . "Direction" }}{{ $group_title = "Directeur ou directrice" }}{{ end }}
+        {{ if eq . "Direction" }}{{ $group_title = "Équipe de direction" }}{{ end }}
         <h2 class="mb-4">{{ $group_title | markdownify }}</h2>
       </div>
     {{ end }}
