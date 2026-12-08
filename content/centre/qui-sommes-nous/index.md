@@ -30,8 +30,10 @@ Le CEP est formé de personnes étudiantes (MSc et PhD) et stagiaires postdoctor
 
 Pour l’année 2026-2027, les membres du CEP sont :
 
-- Avidaan Srivastava, Président, Université de Montréal,
+- Avidaan Srivastava, Président, Université de Montréal
 - Laurie Amen, McGill University
 - Mélissa St-Pierre, Université Laval
+- Anabel Tan, Université de Montréal
+- Florent Thibault, Bishop's University
 - Sam Wong, McGill University
 - Luna Zagorac, McGill University

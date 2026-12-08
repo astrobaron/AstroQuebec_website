@@ -34,7 +34,7 @@ For 2026–2027, the members of the CÉP are:
 - Avidaan Srivastava, Président, Université de Montréal
 - Laurie Amen, McGill University
 - Mélissa St-Pierre, Université Laval
-- Anabel Tan, UNiversité de Montréal
+- Anabel Tan, Université de Montréal
 - Florent Thibault, Bishop's University
 - Sam Wong, McGill University
 - Luna Zagorac, McGill University
