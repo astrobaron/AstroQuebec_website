@@ -50,6 +50,9 @@ fr:
       - name: Activités
         url: activites
         weight: 50
+      - name: Pour le public
+        url: pour-le-public
+        weight: 55
       - name: Nous joindre
         url: contact
         weight: 60
@@ -99,6 +102,9 @@ en:
       - name: Activities
         url: activites
         weight: 50
+      - name: Public Outreach
+        url: public-outreach
+        weight: 55
       - name: Contact
         url: contact
         weight: 60
