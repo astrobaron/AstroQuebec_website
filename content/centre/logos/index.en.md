@@ -8,12 +8,12 @@ share: false
 
 ## Blue logo
 
-[Download the blue AstroQuébec logo (PNG)](astroquebec_blue.png)
+[Download the blue AstroQuébec logo (PNG)](../../../centre/logos/astroquebec_blue.png)
 
 ## Black logo
 
-[Download the black AstroQuébec logo (PNG)](astroquebec_black.png)
+[Download the black AstroQuébec logo (PNG)](../../../centre/logos/astroquebec_black.png)
 
 ## White logo
 
-[Download the white AstroQuébec logo (PNG)](astroquebec.png)
+[Download the white AstroQuébec logo (PNG)](../../../centre/logos/astroquebec.png)
